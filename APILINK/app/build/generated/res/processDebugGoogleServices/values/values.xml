@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">217630026902</string>
+    <string name="google_api_key" translatable="false">AIzaSyCW2nWduMv8BqoeJq-yeRMrguENj9eC4z8</string>
+    <string name="google_app_id" translatable="false">1:217630026902:android:2063eb3148e7382f2966b7</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCW2nWduMv8BqoeJq-yeRMrguENj9eC4z8</string>
+    <string name="google_storage_bucket" translatable="false">remotecameracontrol-705c4.firebasestorage.app</string>
+    <string name="project_id" translatable="false">remotecameracontrol-705c4</string>
+</resources>

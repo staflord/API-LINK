@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217630026902",
+    "project_id": "remotecameracontrol-705c4",
+    "storage_bucket": "remotecameracontrol-705c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217630026902:android:2063eb3148e7382f2966b7",
+        "android_client_info": {
+          "package_name": "com.example.apilink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW2nWduMv8BqoeJq-yeRMrguENj9eC4z8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

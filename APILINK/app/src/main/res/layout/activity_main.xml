@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📱 API LINK - Remote Control"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- КОД СЕССИИ (очень видный) -->
+        <TextView
+            android:id="@+id/tvCodeDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:text="КОД СЕССИИ:\n-- -- -- --"
+            android:textColor="#FFD700"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="#1E1E1E"
+            android:padding="10dp"
+            android:layout_marginBottom="30dp"
+            android:visibility="gone"
+            android:lineSpacingExtra="10dp"/>
+
+        <!-- Блок 1: Создание сессии -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1E1E1E"
+            android:padding="20dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Телефон №1 (Управляющий)"
+                android:textColor="#BB86FC"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="15dp"/>
+
+            <Button
+                android:id="@+id/btnCreateSession"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="🎮 СОЗДАТЬ СЕССИЮ"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#BB86FC"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- Блок 2: Подключение к сессии -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1E1E1E"
+            android:padding="20dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Телефон №2 (Управляемый)"
+                android:textColor="#03DAC6"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="15dp"/>
+
+            <EditText
+                android:id="@+id/etCode"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:hint="Введите 4-значный код сессии"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:inputType="number"
+                android:maxLength="4"
+                android:background="#2C2C2C"
+                android:paddingStart="20dp"
+                android:layout_marginBottom="15dp"/>
+
+            <Button
+                android:id="@+id/btnJoinSession"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="📱 ПОДКЛЮЧИТЬСЯ"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#03DAC6"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- Блок 3: Панель управления (только для создателя) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1E1E1E"
+            android:padding="20dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="30dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚙️ Управление (только для создателя)"
+                android:textColor="#FF9800"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="15dp"/>
+
+            <!-- Команды для телефона №2 -->
+            <Button
+                android:id="@+id/btnStartCamera"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="📷 Показать свою камеру"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF9800"
+                android:layout_marginBottom="10dp"/>
+
+            <Button
+                android:id="@+id/btnStartScreen"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="🖥️ Запустить экран телефона №2"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2196F3"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- Управление телефоном №2 -->
+            <Button
+                android:id="@+id/btnRemoteControl"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="🎮 Управлять телефоном №2"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#9C27B0"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- Блок 4: Статус -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Статус: Запуск приложения..."
+            android:textColor="#CCCCCC"
+            android:textSize="16sp"
+            android:padding="20dp"
+            android:background="#1E1E1E"
+            android:gravity="center"
+            android:lineSpacingExtra="5dp"/>
+
+    </LinearLayout>
+</ScrollView>

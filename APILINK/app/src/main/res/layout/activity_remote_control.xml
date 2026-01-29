@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="16dp">
+
+    <!-- Информация о сессии -->
+    <TextView
+        android:id="@+id/tvSessionInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Управление телефоном №2"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="15dp"
+        android:background="#1E1E1E"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Кнопки навигации -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="15dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="◀ НАЗАД"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF5722"
+            android:textSize="16sp"
+            android:layout_margin="2dp"/>
+
+        <Button
+            android:id="@+id/btnHome"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="🏠 ДОМОЙ"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:textSize="16sp"
+            android:layout_margin="2dp"/>
+
+        <Button
+            android:id="@+id/btnRecent"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="□ ПЕРЕКЛ."
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2196F3"
+            android:textSize="16sp"
+            android:layout_margin="2dp"/>
+
+    </LinearLayout>
+
+    <!-- Системные кнопки -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="20dp">
+
+        <Button
+            android:id="@+id/btnVolumeDown"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="🔈 ТИШЕ"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#9C27B0"
+            android:textSize="16sp"
+            android:layout_margin="2dp"/>
+
+        <Button
+            android:id="@+id/btnPower"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="🔒 БЛОКИРОВКА"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#607D8B"
+            android:textSize="16sp"
+            android:layout_margin="2dp"/>
+
+        <Button
+            android:id="@+id/btnVolumeUp"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="🔊 ГРОМЧЕ"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#9C27B0"
+            android:textSize="16sp"
+            android:layout_margin="2dp"/>
+
+    </LinearLayout>
+
+    <!-- Кнопка выхода -->
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="← ВЕРНУТЬСЯ В ГЛАВНОЕ МЕНЮ"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF9800"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

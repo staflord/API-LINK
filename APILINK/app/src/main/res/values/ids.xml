@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnCreateSession" type="id" />
+    <item name="btnJoinSession" type="id" />
+    <item name="etSessionCode" type="id" />
+    <item name="tvStatus" type="id" />
+    <item name="btnStartCamera" type="id" />
+    <item name="btnStartScreen" type="id" />
+    <item name="btnVolumeUp" type="id" />
+    <item name="btnBackToMain" type="id" />
+    <item name="btnPower" type="id" />
+    <item name="btnVolumeDown" type="id" />
+    <item name="btnRecent" type="id" />
+    <item name="btnHome" type="id" />
+    <item name="touchArea" type="id" />
+    <item name="tvRemoteStatus" type="id" />
+</resources>
